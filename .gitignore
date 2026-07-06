@@ -1,0 +1,28 @@
+.git
+.env
+.DS_Store
+airflow_settings.yaml
+__pycache__/
+astro
+.venv
+.astro/standalone/
+airflow-webserver.pid
+webserver_config.py
+airflow.cfg
+airflow.db
+.astro/*.local.yml
+.astro/*.local.yaml
+airflow_settings.yaml 
+*.pyc
+*.pyo
+.airflowignore
+astro/*
+*.txt
+*.csv
+*.xlsx
+*.json
+!df_ligas.csv                # excepción: este sí se versiona (no tiene datos sensibles)
+!team_table.csv              # excepción: tabla maestra de equipos
+.vscode/
+.idea/
+*.code-workspace
